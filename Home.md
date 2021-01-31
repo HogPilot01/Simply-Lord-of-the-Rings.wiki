@@ -1,9 +1,9 @@
 Welcome to the Simply-Lord-of-the-Rings wiki! All mods and config changes to mods will be documented here.
 
 Mod List:
-* The Lord of the Rings Mod: Legacy
-* AppleCore
-* Better Builder's Wands
+* [The Lord of the Rings Mod: Legacy](https://www.curseforge.com/minecraft/mc-mods/the-lord-of-the-rings-mod-legacy)
+* [AppleCore](https://www.curseforge.com/minecraft/mc-mods/applecore)
+* [Better Builder's Wands](https://www.curseforge.com/minecraft/mc-mods/better-builders-wands)
 * Better Horse Hud
 * Better HUD
 * BetterFps
